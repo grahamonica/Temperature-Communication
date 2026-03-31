@@ -48,7 +48,3 @@ Common message formats:
 3. Build and run the `BLE_UI` scheme on an iPhone or iPad with Bluetooth enabled.
 4. Flash one of the sketches in `BLE_UI/Arduino_Files/` to your ESP32-C6.
 5. Power the board, then tap `Connect` in the app.
-
-## Repo Hygiene
-
-This repo now ignores local Xcode user state and macOS Finder files so the Git history stays focused on source code and project assets.
