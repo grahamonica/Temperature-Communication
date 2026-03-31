@@ -1,0 +1,13 @@
+.DS_Store
+
+# Xcode user and build state
+DerivedData/
+build/
+*.xcuserstate
+BLE_UI.xcodeproj/xcuserdata/
+BLE_UI.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Editor noise
+.idea/
+.vscode/
+
